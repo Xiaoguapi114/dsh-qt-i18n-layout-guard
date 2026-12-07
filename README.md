@@ -1,0 +1,1 @@
+# qt-i18n-layout-guard
