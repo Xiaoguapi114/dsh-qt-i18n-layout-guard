@@ -22,23 +22,27 @@ The skill covers:
 
 ## Install
 
-> Not published to npm yet. Install from this GitHub repository (or from a local checkout).
+> Published on npm as **`dsh-qt-i18n-layout-guard`**. Install it by package name from the npm registry, or from this GitHub repository / a local checkout.
 
 ### DSH Desktop
 
 1. Open **Plugins** → **Add plugin** (中文界面：**插件** → **添加插件**).
-2. Paste the repository URL:
+2. Paste the package name:
 
    ```text
-   https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard
+   dsh-qt-i18n-layout-guard
    ```
 
+   The GitHub repository URL works too: `https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard`.
 3. Confirm the source and choose **Install**.
 4. If DSH asks for a restart, restart the app, then start a new session. The skill appears in that session's skill catalog.
 
 ### Command line
 
 ```sh
+# npm package name (recommended)
+dsh plugin --profile <profile> add dsh-qt-i18n-layout-guard
+
 # GitHub shorthand
 dsh plugin --profile <profile> add github:Xiaoguapi114/dsh-qt-i18n-layout-guard
 
@@ -106,7 +110,7 @@ The skill body is plain Markdown under `assets/qt-i18n-layout-guard/`; review th
 
 ## Community catalog
 
-The plugin is submitted to the [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) catalog in [PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510). After that PR is merged it appears on the catalog site and in the **Plugin Market** tab of [dsh-market](https://github.com/dsh-market/dsh-market); its listing installs from this repository. The DSH **Discover** tab and the `plugin_market` tool read the format-1 community index, which only lists npm-published versions, so they will show the plugin once it is published to npm as well. Until then, install with the repository URL above.
+The plugin is published on npm as `dsh-qt-i18n-layout-guard` and submitted to the [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) catalog in [PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510). After that PR is merged it appears on the catalog site, in the **Plugin Market** tab of [dsh-market](https://github.com/dsh-market/dsh-market), and in the format-1 community index that the DSH **Discover** tab and the `plugin_market` tool read; each listing installs the npm version.
 
 ## License
 

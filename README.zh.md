@@ -22,23 +22,27 @@
 
 ## 安装
 
-> 暂未发布到 npm。请从本 GitHub 仓库（或本地目录）安装。
+> 已发布到 npm：**`dsh-qt-i18n-layout-guard`**。可以按包名从 npm registry 安装，也可以从本 GitHub 仓库或本地目录安装。
 
 ### DSH Desktop
 
 1. 打开 **插件** → **添加插件**（英文界面：**Plugins** → **Add plugin**）。
-2. 粘贴仓库地址：
+2. 粘贴包名：
 
    ```text
-   https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard
+   dsh-qt-i18n-layout-guard
    ```
 
+   粘贴 GitHub 仓库地址也可以：`https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard`。
 3. 确认来源后点 **安装**。
 4. 如果 DSH 提示需要重启，请重启应用，然后新开一个会话。技能会出现在该会话的技能目录中。
 
 ### 命令行
 
 ```sh
+# npm 包名（推荐）
+dsh plugin --profile <profile> add dsh-qt-i18n-layout-guard
+
 # GitHub 简写
 dsh plugin --profile <profile> add github:Xiaoguapi114/dsh-qt-i18n-layout-guard
 
@@ -106,7 +110,7 @@ dsh plugin --profile <profile> add "$(pwd)"
 
 ## 社区目录
 
-插件已提交到 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 目录：[PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510)。该 PR 合并后会出现在目录站点，以及 [dsh-market](https://github.com/dsh-market/dsh-market) 的 **插件市场** Tab 中；目录里的安装方式就是本仓库。DSH 官方实验性的 **Discover** 页与 `plugin_market` 工具读取的是 format-1 社区索引，该索引只收录已发布到 npm 的版本，所以等本插件发布 npm 后才会出现在那里。在此之前，请使用上文的仓库地址安装。
+插件已发布到 npm（`dsh-qt-i18n-layout-guard`），并已提交到 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 目录：[PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510)。该 PR 合并后会出现在目录站点，以及 [dsh-market](https://github.com/dsh-market/dsh-market) 的 **插件市场** Tab 中，可按名称搜索、一键安装。DSH 官方实验性的 **Discover** 页与 `plugin_market` 工具读取的 format-1 社区索引也会在合并后收录 npm 版本。
 
 ## 许可证
 
