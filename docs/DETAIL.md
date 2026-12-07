@@ -1,0 +1,1 @@
+![A fixed-width control cuts an English word at its right border with a red warning badge, while the flexible control wraps the same words completely on two lines inside the green border with a check badge](preview.png)

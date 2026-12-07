@@ -1,0 +1,50 @@
+{
+  "name": "dsh-qt-i18n-layout-guard",
+  "version": "1.0.0",
+  "description": "Ships the qt-i18n-layout-guard agent skill: Chinese-canonical Qt Widgets translation accuracy, runtime language-switch stability, and anti-truncation layout guards.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard.git"
+  },
+  "homepage": "https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard#readme",
+  "bugs": {
+    "url": "https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "qt",
+    "qt-widgets",
+    "i18n",
+    "internationalization",
+    "translation",
+    "layout"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qt i18n layout guard",
+    "description": "Ships the `qt-i18n-layout-guard` agent skill for Qt Widgets projects that keep Simplified Chinese as the canonical translation key. The skill walks a project from key extraction to delivery: collect Chinese UI keys from `.ui`/`.cpp`/`.h`, validate JSON runtime dictionaries or Qt `.ts` translations, review bilingual or multilingual runtime switching for missed translations and side effects, remove text truncation and broken words in the layout, and add offscreen pixel-level fit checks (1024x600 touch baseline by default, configurable). Use it by asking for translation or layout work in a Qt project, by loading it with the `skill` tool, or with `/qt-i18n-layout-guard`. The bundled `references/`, `scripts/` and `examples/` files are exposed as the skill's resource directory; the scripts need Python 3 and the offscreen checks need a Qt build and test environment. The plugin only provides instructions and helpers: it never edits project files by itself, and disabling it removes the skill from the catalog without touching the project.",
+    "detail": "docs/DETAIL.md"
+  }
+}

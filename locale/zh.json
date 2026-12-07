@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qt 中文基准多语言与防截断布局守卫",
+    "description": "为以简体中文为唯一基准键的 Qt Widgets 项目提供 `qt-i18n-layout-guard` 技能。技能覆盖从词条提取到交付的完整闭环：从 `.ui`/`.cpp`/`.h` 提取中文 UI 词条，校验 JSON 运行时词典或 Qt `.ts` 翻译，审查双语/多语运行时切换的漏翻与副作用，消除布局中的文字截断与单词显示不全，并接入 offscreen 像素级适配回归（默认 1024x600 触屏基线，可按项目视口覆盖）。可在 Qt 项目中直接提出翻译或布局改造需求，用 `skill` 工具加载，或以 `/qt-i18n-layout-guard` 显式调用。附带 `references/`、`scripts/`、`examples/` 作为技能资源目录；脚本需要 Python 3，像素级检查需要 Qt 构建与测试环境。插件本身只提供说明与辅助脚本，不会主动修改项目文件；停用后仅从技能目录移除，不影响项目。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
