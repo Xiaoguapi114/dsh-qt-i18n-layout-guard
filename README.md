@@ -104,6 +104,10 @@ dsh plugin --profile <profile> add "$(pwd)"
 
 The skill body is plain Markdown under `assets/qt-i18n-layout-guard/`; review the frontmatter stays intact when editing. New sessions (or a plugin reload) pick up changes.
 
+## Community catalog
+
+The plugin is submitted to the [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) catalog in [PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510). After that PR is merged it appears on the catalog site and in the **Plugin Market** tab of [dsh-market](https://github.com/dsh-market/dsh-market); its listing installs from this repository. The DSH **Discover** tab and the `plugin_market` tool read the format-1 community index, which only lists npm-published versions, so they will show the plugin once it is published to npm as well. Until then, install with the repository URL above.
+
 ## License
 
 [MIT](LICENSE)

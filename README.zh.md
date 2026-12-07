@@ -104,6 +104,10 @@ dsh plugin --profile <profile> add "$(pwd)"
 
 技能正文是 `assets/qt-i18n-layout-guard/` 下的普通 Markdown，修改时请保留 frontmatter。新开会话（或重载插件）即可生效。
 
+## 社区目录
+
+插件已提交到 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 目录：[PR #21510](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21510)。该 PR 合并后会出现在目录站点，以及 [dsh-market](https://github.com/dsh-market/dsh-market) 的 **插件市场** Tab 中；目录里的安装方式就是本仓库。DSH 官方实验性的 **Discover** 页与 `plugin_market` 工具读取的是 format-1 社区索引，该索引只收录已发布到 npm 的版本，所以等本插件发布 npm 后才会出现在那里。在此之前，请使用上文的仓库地址安装。
+
 ## 许可证
 
 [MIT](LICENSE)
